@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.1](https://github.com/beanbeanjuice/EspressoShare/compare/espresso-share-v1.0.0...espresso-share-v1.0.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** Bump @mediabunny/server from 1.66.2 to 1.66.4 ([#15](https://github.com/beanbeanjuice/EspressoShare/issues/15)) ([87d280a](https://github.com/beanbeanjuice/EspressoShare/commit/87d280a9f86e0eaa2cbfd1ec4a6b552003b91a46))
+* **deps:** Bump @mui/material from 9.5.0 to 9.6.0 ([#16](https://github.com/beanbeanjuice/EspressoShare/issues/16)) ([3bedcda](https://github.com/beanbeanjuice/EspressoShare/commit/3bedcdad29e590c0bb6bf813ba33fb93ccc19596))
+* **deps:** Bump @mui/material-nextjs from 9.5.0 to 9.6.0 ([#13](https://github.com/beanbeanjuice/EspressoShare/issues/13)) ([25e7e2c](https://github.com/beanbeanjuice/EspressoShare/commit/25e7e2cc905c1070c93f7e42e0449c927b27c1a5))
+* **deps:** Bump @videojs/react from 10.5.0 to 10.7.0 ([#17](https://github.com/beanbeanjuice/EspressoShare/issues/17)) ([d4b0439](https://github.com/beanbeanjuice/EspressoShare/commit/d4b0439fb8cf580da2c9b1baef3a77fb6d0dafb0))
+* **deps:** Bump better-auth from 1.7.15 to 1.7.28 ([#14](https://github.com/beanbeanjuice/EspressoShare/issues/14)) ([ee827e3](https://github.com/beanbeanjuice/EspressoShare/commit/ee827e3bf6c9b1a5b1c67e672c7aeb6fdf20d9ae))
+
 ## 1.0.0 (2026-11-23)
 
 
