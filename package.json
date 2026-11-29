@@ -19,7 +19,7 @@
     "@emotion/styled": "^11.14.1",
     "@mediabunny/server": "^1.66.2",
     "@mui/icons-material": "^9.5.0",
-    "@mui/material": "^9.5.0",
+    "@mui/material": "^9.6.0",
     "@mui/material-nextjs": "^9.5.0",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
