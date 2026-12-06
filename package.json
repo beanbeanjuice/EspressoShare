@@ -41,7 +41,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.3",
     "prisma": "7.10.1",
-    "sass": "^1.107.1",
+    "sass": "^1.108.2",
     "tsx": "^4.23.15",
     "typescript": "^5"
   },
