@@ -26,7 +26,7 @@
     "@videojs/react": "^10.7.0",
     "better-auth": "^1.7.28",
     "mediabunny": "^1.65.2",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "sqids": "^0.3.0",
