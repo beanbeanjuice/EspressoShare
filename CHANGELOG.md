@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.2](https://github.com/beanbeanjuice/EspressoShare/compare/espresso-share-v1.0.1...espresso-share-v1.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps-dev:** Bump eslint-config-next from 16.4.3 to 16.5.0 ([#26](https://github.com/beanbeanjuice/EspressoShare/issues/26)) ([6c33c19](https://github.com/beanbeanjuice/EspressoShare/commit/6c33c199f2be9bb317c72d41c09e0cf8498a9103))
+* **deps-dev:** Bump sass from 1.107.1 to 1.108.2 ([#25](https://github.com/beanbeanjuice/EspressoShare/issues/25)) ([5bd0206](https://github.com/beanbeanjuice/EspressoShare/commit/5bd020677f49844fe36ef6b40365c809f949d1bc))
+* **deps:** Bump @mediabunny/server from 1.66.4 to 1.66.5 ([#24](https://github.com/beanbeanjuice/EspressoShare/issues/24)) ([c7ff442](https://github.com/beanbeanjuice/EspressoShare/commit/c7ff442b008d58caa2a92328a9b4b9f6bbcf2010))
+* **deps:** Bump cross-spawn from 7.0.6 to 7.1.2 ([#29](https://github.com/beanbeanjuice/EspressoShare/issues/29)) ([969ab97](https://github.com/beanbeanjuice/EspressoShare/commit/969ab97ba22ae4dcfda944eb9ca2a66fcd3b8531))
+* **deps:** Bump next from 16.4.6 to 16.5.0 ([#22](https://github.com/beanbeanjuice/EspressoShare/issues/22)) ([8c8972b](https://github.com/beanbeanjuice/EspressoShare/commit/8c8972b94c083862125f05ae936d64f8047801ef))
+* **deps:** Bump react-dom from 19.3.0 to 19.3.1 ([#23](https://github.com/beanbeanjuice/EspressoShare/issues/23)) ([7037e5f](https://github.com/beanbeanjuice/EspressoShare/commit/7037e5ff1cd8652dd37eeebc829fb49d03c5db03))
+
 ## [1.0.1](https://github.com/beanbeanjuice/EspressoShare/compare/espresso-share-v1.0.0...espresso-share-v1.0.1) (2026-11-29)
 
 
