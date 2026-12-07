@@ -185,8 +185,8 @@ importers:
         specifier: ^11.14.1
         version: 11.14.1(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0)
       '@mediabunny/server':
-        specifier: ^1.66.4
-        version: 1.66.4(mediabunny@1.65.2)
+        specifier: ^1.66.5
+        version: 1.66.5(mediabunny@1.65.2)
       '@mui/icons-material':
         specifier: ^9.5.0
         version: 9.5.0(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.1))(react@19.3.1))(@types/react@19.3.0)(react@19.3.1)
@@ -889,13 +889,13 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@mediabunny/prores@1.66.4':
-    resolution: {integrity: sha512-XpIQV9gDiHkK91RfyaBgp3BQtju1dQJLZ9IyeGFLmaxLE/GLHncWoYeLettI4Ugf2YNSw4ZTD98KT24Y0oaU4A==}
+  '@mediabunny/prores@1.66.5':
+    resolution: {integrity: sha512-uOctEx7htzrc8SY/9vmOfCBn7vejiKivqDvZ6bYduIu7oHBKXeKHKY7clyFl0j+LmbUIuKmNBv3Iqlmeow9G+Q==}
     peerDependencies:
       mediabunny: ^1.49.0
 
-  '@mediabunny/server@1.66.4':
-    resolution: {integrity: sha512-JZyooBxhHfzpIoPolb4fURIcMSLVwLmt10BUdm56fH3Wcdkh9n2Fe/PzaSUFzoBVoGjwOX6AMMibbVyeGHWymw==}
+  '@mediabunny/server@1.66.5':
+    resolution: {integrity: sha512-VzNq1sRsaHxgY74d86FOzDOjkYiDinl8eCjbqd+OFkCDLXiy2QfKBqSZmVZ/J2ZdWK9W7kYjMqdlabTrWWY3hg==}
     peerDependencies:
       mediabunny: ^1.45.0
 
@@ -4104,14 +4104,14 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mediabunny/prores@1.66.4(mediabunny@1.65.2)':
+  '@mediabunny/prores@1.66.5(mediabunny@1.65.2)':
     dependencies:
       mediabunny: 1.65.2
       turbores: 1.2.6
 
-  '@mediabunny/server@1.66.4(mediabunny@1.65.2)':
+  '@mediabunny/server@1.66.5(mediabunny@1.65.2)':
     dependencies:
-      '@mediabunny/prores': 1.66.4(mediabunny@1.65.2)
+      '@mediabunny/prores': 1.66.5(mediabunny@1.65.2)
       mediabunny: 1.65.2
       node-av: 6.2.0
     transitivePeerDependencies:
