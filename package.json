@@ -1,6 +1,6 @@
 {
   "name": "espresso-share",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "scripts": {
     "dev:containers": "docker compose -f docker-compose.dev.yml up -d",
