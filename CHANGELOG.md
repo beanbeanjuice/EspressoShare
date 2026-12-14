@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.3](https://github.com/beanbeanjuice/EspressoShare/compare/espresso-share-v1.0.2...espresso-share-v1.0.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps-dev:** Bump @types/node from 26.6.6 to 26.6.12 ([#30](https://github.com/beanbeanjuice/EspressoShare/issues/30)) ([fdd9efc](https://github.com/beanbeanjuice/EspressoShare/commit/fdd9efcdde35a46a87ed7a92171280a2387cca23))
+* **deps-dev:** Bump sass from 1.108.2 to 1.109.0 ([#31](https://github.com/beanbeanjuice/EspressoShare/issues/31)) ([1843008](https://github.com/beanbeanjuice/EspressoShare/commit/1843008158ba5cedb7e168a01cb73a2a7f9d17dd))
+* **deps:** Bump @mui/icons-material from 9.5.0 to 9.6.0 ([#33](https://github.com/beanbeanjuice/EspressoShare/issues/33)) ([a702bda](https://github.com/beanbeanjuice/EspressoShare/commit/a702bda62394f5f7db1c0a36a63f8102517ec1d0))
+* **deps:** Bump better-auth from 1.7.28 to 1.7.30 ([#34](https://github.com/beanbeanjuice/EspressoShare/issues/34)) ([2e6a7f4](https://github.com/beanbeanjuice/EspressoShare/commit/2e6a7f44e2e4d555e13d00d603a62e5e8dc73b3e))
+* **deps:** Bump next from 16.5.0 to 16.5.1 ([#32](https://github.com/beanbeanjuice/EspressoShare/issues/32)) ([904a2ac](https://github.com/beanbeanjuice/EspressoShare/commit/904a2ac45186dd00541d02b91f754e4f4c4d702d))
+
 ## [1.0.2](https://github.com/beanbeanjuice/EspressoShare/compare/espresso-share-v1.0.1...espresso-share-v1.0.2) (2026-12-07)
 
 
